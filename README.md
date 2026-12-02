@@ -196,15 +196,16 @@ If you find BEAST or BEAST3D useful in your research, please cite:
   url       = {https://openreview.net/forum?id=AeqPIRKUni}
 }
 
-@article{wang2026beast3d,
-  title   = {BEAST3D: Animal behavioral analysis and neural encoding
-             from multi-view video via Gaussian splatting},
-  author  = {Wang, Yanchen and Aharon, Lenny and Zhu, Wangshu and
-             Daruwalla, Kyle and Zhang, Linghua and Zou, Jiaru and
-             Chettih, Selmaan and Hou, Helen and Paninski, Liam and
-             Whiteway, Matthew R.},
-  journal = {arXiv preprint arXiv:2606.02937},
-  year    = {2026}
+@inproceedings{wang2026beast3d,
+  title     = {BEAST3D: Animal behavioral analysis and neural encoding
+               from multi-view video via Gaussian splatting},
+  author    = {Wang, Yanchen and Aharon, Lenny and Zhu, Wangshu and
+               Daruwalla, Kyle and Zhang, Linghua and Zou, Jiaru and
+               Chettih, Selmaan N. and Hou, Xun Helen and Paninski, Liam and
+               Whiteway, Matthew R},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year      = {2026},
+  url       = {https://openreview.net/forum?id=nWHsSjFVA0}
 }
 ```
 
