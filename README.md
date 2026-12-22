@@ -18,6 +18,7 @@
 
 </div>
 
+
 `beast` is the official code for **BEAST** (ICLR 2026) and **BEAST3D** (NeurIPS 2026, Oral).
 Both pretrain vision transformers on *unlabeled* video from your own experiments, producing
 backbones for downstream tasks such as pose estimation, action segmentation, and neural encoding.
